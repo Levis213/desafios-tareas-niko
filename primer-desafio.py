@@ -41,3 +41,5 @@ else:
     print("Mi edad es menor a 20 y mi altura es mayor a 1.60")
 
 #Falta por abordad el bonus de la actividad
+
+#comentario
